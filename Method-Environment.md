@@ -22,10 +22,9 @@ false
 false
 true
 ```
-In the above example:
-* `baseFoo1` and `baseFoo2` share the same Method Environment, 
-* `extendedFoo1` has its own Method Environment, 
-* `baseFoo1` and `extendedFoo1` as well as `baseFoo2` and `extendedFoo1` have different environments;
+In the above example, when we create an instance of the class, 2 method environments will spawn - one for each class in the inheritance hierarchy:
+* `baseFoo1` and `baseFoo2` will share the same Method Environment, 
+* `extendedFoo1` will has its own Method Environment, 
 
 That's it! 
 
