@@ -25,7 +25,9 @@ local instance = ft.class.Test();
 ```
 [Error]  ?:-1: attempt to call a nil value (field 'print')
 ```
-So by adding the method extension table at the beginning of the class (**must be with index / or key '[1]'**) we can extend the method environment. This is what we did in the first example, by extending the method environment with the `print` function we got access to the global `print` function.
+So by adding the method extension table at the beginning of the class (**must be with index / or key [1]**) we can extend the method environment. This is what we did in the first example, by extending the method environment with the `print` function we got access to the global `print` function.
+
+**Limitation:** We can only add functions or tables (and classes, since they are basically tables) to the Method Environment Extensions table.
 
 ## Capture and override global functions
 
