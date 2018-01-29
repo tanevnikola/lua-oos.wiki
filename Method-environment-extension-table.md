@@ -1,6 +1,6 @@
 ***Let start by examining the code from the first example***
 ```lua
-local ft = require "lib.oop"
+local ft = require "lib.oos"
 ft.class.Test() {
     {print = print;};
     constructor = function()
@@ -13,7 +13,7 @@ You might have noticed the strange table at the beginning of the class definitio
 
 ***Consequentially, this will fail:***
 ```lua
-local ft = require "lib.oop"
+local ft = require "lib.oos"
 ft.class.Test() {
     constructor = function()
         print("Hello World!")
