@@ -1,4 +1,4 @@
-# lua-oos
+# lua-oos (Object Oriented Scripting)
 Fast and powerful OOP library for Lua. Generates simple classes without metatables. 
 
 The code is readable and people with OOP experience will feel at home using it.
