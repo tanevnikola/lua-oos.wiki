@@ -1,31 +1,33 @@
-***Let examine the code from the first example***
-```lua
-local ft = require "lib.oop"
-ft.class.Test() {
-    {print = print;};
-    constructor = function()
-        print("Hello World!")
-    end;
-}
-local instance = ft.class.Test();
-```
-You might have noticed the strange table at the beginning of the class definition: `{print = print;}`. This is the method environment *extension* table. By default all the methods have very limited access and do not directly see the global `_G` table.
+The methods have no access to the global environment and they are sandboxed. In this section we can see how can we mold the environment to our liking.
 
-***Consequentially, this will fail:***
+**Note:** The Method Environment is same for all the methods of an instance but per class. What it means is that there is one Method Environment per class when there is inheritance. Sounds complex but it's not :).
+
+***Lets explain it with an example***
 ```lua
-local ft = require "lib.oop"
-ft.class.Test() {
-    constructor = function()
-        print("Hello World!")
-    end;
+ft.class.Base(){
+    baseFoo1 = function() return _ENV; end;
+    baseFoo2 = function() return _ENV; end;
 }
-local instance = ft.class.Test();
+ft.class.Extended(ft.class.Base){
+    extendedFoo1 = function() return _ENV; end;
+}
+local instance = ft.class.Extended();
+print(instance.extendedFoo1() == instance.baseFoo1());
+print(instance.extendedFoo1() == instance.baseFoo2());
+print(instance.baseFoo1() == instance.baseFoo1());
 ```
 ***Output***
 ```
-[Error]  ?:-1: attempt to call a nil value (field 'print')
+false
+false
+true
 ```
-So by adding the method extension table at the beginning of the class (must be with index / or key '[1]') we can extend the method environment. This is what we did in the first example, by extending the method environment with the `print` function we got access to the global `print` function.
+In the above example:
+* `baseFoo1` and `baseFoo2` share the same Method Environment, 
+* `extendedFoo1` has its own Method Environment, 
+* `baseFoo1` and `extendedFoo1` as well as `baseFoo2` and `extendedFoo1` have different environments;
+
+That's it! 
 
 **Lets discuss in more details about how the method environment is constructed and accessed**
 
