@@ -29,8 +29,9 @@ In the above example:
 
 That's it! 
 
-**Note:** This rule is a consequence of the `super` table. To achieve a separate super table depending on where the method is located we must have a separate environment per class
-**Note:** See how can we achieve encapsulation by maintaining this rule
+**Note:** This rule is a consequence of the `super` table. To achieve a separate super table depending on where the method is located we must have a separate environment per class;
+
+**Note:** See how can we achieve encapsulation by maintaining this rule;
 
 **Lets discuss in more details about how the method environment is constructed and accessed**
 
