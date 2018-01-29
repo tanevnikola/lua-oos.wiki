@@ -2,7 +2,7 @@ To define a class use the `ft.class` functor. It provides a mechanism for chaini
 
 ***Lets define a class and then make a single instance***
 ```lua
-local ft = require "lib.oop"
+local ft = require "lib.oos"
 
 -- define the class ft.class.example1.Test
 ft.class.example1.Test() {
@@ -32,7 +32,7 @@ Of-course `:` is still valid and will pass the caller as the first argument to t
 
 ***Lets see it in practice***
 ```lua
-local ft = require "lib.oop"
+local ft = require "lib.oos"
 
 ft.class.example2.Test() {
     -- capture global print
