@@ -24,7 +24,9 @@ Hello World!
 [class ft.class.example1.Test]
 ```
 
-Unlike other OOP frameworks for Lua, this one is built with an idea that the `:` syntactic sugar creates more problems than solutions. For example, if the only way to have access to the class instance is by passing `this` (or `self`), then you have a problem if you accidentally omit to pass it or to use `:`. Of-course `:` is still valid and will pass the caller as the first argument to the method, so if you like it then freely use it. 
+Unlike other OOP frameworks for Lua, this one is built with an idea that the `:` syntactic sugar creates more problems than solutions. For example, if the only way to have access to the class instance is by passing `this` (or `self`), then you have a problem if you accidentally omit to pass it or to use `:`. In this framework you always have this (unless you intentionally don't override it with `nil` or something else) since it is part of the [Method Environment Table](../wiki/Method-Environment-Table). 
+
+Of-course `:` is still valid and will pass the caller as the first argument to the method, so if you like it then freely use it. 
 
 ***Lets see it in practice***
 ```lua
