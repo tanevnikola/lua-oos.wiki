@@ -3,34 +3,23 @@ It is a reference to the class instance itself. Simple as that, or as `this` :).
 ***Example***
 ```lua
 ft.class.Test() {
-    {print = print};
-    constructor = function()
-        this.x = "Hello World!"
-    end;
     getThisFromBase = function()
         return this;
     end;
 }
 ft.class.Extended(ft.class.Test) {
-    printX = function()
-        print(this.x);
-    end;
     getThis = function()
         return this;
     end;
 }
 
 local instance = ft.class.Extended();
-print(instance.x);
-instance.printX();
 print(instance == instance.getThis());
 print(instance == instance.getThisFromBase());
 ```
 ***Output***
 ```
-Hello World!
-Hello World!
 true
 true
 ```
-as you can see `this` is actually the instance
+as you can see `this` is actually the instance and is same whether is accessed from the base class, top class or from the outside by referencing the instance of the class.
