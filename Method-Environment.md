@@ -22,8 +22,6 @@ Method environment table can be extended, *as seen in the first example*, with t
 
 The method environment is consisted of 4 different things or concepts:
 * [`this` table](../%60this%60-table)
-* `super` table (we will talk in more details later when we will discuss inheritance),
-* method environment extension table (the first table in the class definition, or the table with index `[1]`,
+* `super` table,
+* method environment extension table,
 * upvalues;
-
-Also we have to understand that the method environment is shared across all the methods in the class (but it is different for methods that belong in different levels of the class hierarchy, but more on this later when we'll discuss the class inheritance)
