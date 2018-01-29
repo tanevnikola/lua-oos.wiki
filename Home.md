@@ -1,2 +1,2 @@
-# Welcome to the OOS (Object Oriented Scripting) wiki!
+Welcome to the OOS (Object Oriented Scripting) wiki!
 
