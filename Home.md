@@ -16,12 +16,11 @@ local example1 = ft.class.Test();
 ```
 
 ## Features:
-- Inheritance
-- Constructors (base to top call order)
-- Polymorphism via overloading (also allows access to base methods via super)
-- Encapsulation (private and public access)
-- Statics through upvalues
-- Namespaces
-- Sandboxing through customizable method environment
+- Inheritance,
+- Dynamic polymorphism,
+- Encapsulation,
+- Static variables,
+- Namespaces,
+- Sandboxing,
 - Utilities such as: isclass, issubclass, issamebase, issame, isdifferent...
 
