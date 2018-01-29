@@ -3,14 +3,23 @@ It is a reference to the class instance itself. Simple as that, or as `this` :).
 ***Example***
 ```lua
 ft.class.Test() {
+    {print = print};
     constructor = function()
         this.x = "Hello World!"
     end;
 }
-local instance = ft.class.Test();
+ft.class.Extended(ft.class.Test) {
+    printX = function()
+        print(this.x);
+    end
+}
+
+local instance = ft.class.Extended();
 print(instance.x);
+instance.printX();
 ```
 ***Output***
 ```
+Hello World!
 Hello World!
 ```
