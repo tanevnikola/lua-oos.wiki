@@ -1,6 +1,6 @@
 * [Home](../wiki)
-* [Basics](../Define-a-class-and-create-an-instance)
-* [Method Environment](../Method-Environment)
+* [Basics](../wiki/Define-a-class-and-create-an-instance)
+* [Method Environment](../wiki/Method-Environment)
   * `this` table
   * `super` table
   * upvalues
