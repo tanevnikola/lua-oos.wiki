@@ -25,5 +25,7 @@ local example1 = ft.class.Test();
 - Utilities such as: isclass, issubclass, issamebase, issame, isdifferent...
 
 [Check the basics](../wiki/Define-a-class-and-create-an-instance)
+
 [Installation](../wiki/Installation)
+
 [Performance](../wiki/Performance)
