@@ -30,7 +30,7 @@ So by adding the method extension table at the beginning of the class (must be w
 **Lets discuss a bit more about the method environment and how it is created**
 
 The method environment is consisted of 4 different things or concepts:
-* [`this` table](../%60this%60-table)
+* [`this`](../%60this%60-table) table,
 * `super` table,
-* method environment extension table,
+* [method environment extension table](../Method-environment-extension-table),
 * upvalues;
