@@ -33,6 +33,6 @@ That's it!
 
 The method environment is consisted of 4 different things or concepts:
 * [`this`](../wiki/%60this%60-table) table,
-* `super` table,
-* [method environment extension table](../wiki/Method-environment-extension-table),
-* upvalues;
+* [`super`](../wiki/%60super%60-table) table,
+* [upvalues](../wiki/upvalues),
+* [method environment extension table](../wiki/Method-environment-extension-table);
