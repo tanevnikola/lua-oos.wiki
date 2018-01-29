@@ -58,7 +58,7 @@ you can see that the `print` function behavior is modified if accessed from insi
 
 In the method extension table, if you add a table field, each instance will have the reference to the same table which means that the fields inside will be the same for each instance of the class. 
 
-***Best shown with example***
+***Best shown with an example***
 ```lua
 ft.class.Test() {
     {
