@@ -11,15 +11,21 @@ ft.class.Test() {
 ft.class.Extended(ft.class.Test) {
     printX = function()
         print(this.x);
-    end
+    end;
+    getThis = function()
+        return this;
+    end;
 }
 
 local instance = ft.class.Extended();
 print(instance.x);
 instance.printX();
+print(instance == instance.getThis())
 ```
 ***Output***
 ```
 Hello World!
 Hello World!
+true
 ```
+as you can see `this` is actually the instance
