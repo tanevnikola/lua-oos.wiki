@@ -1,1 +1,2 @@
-Welcome to the lua-oos wiki!
+# Welcome to the OOS (Object Oriented Scripting) wiki!
+
