@@ -24,4 +24,31 @@ Hello World!
 [class ft.class.example1.Test]
 ```
 
-Unlike other OOP frameworks for Lua, this one is built with an idea that the `:` syntactic sugar creates more problems than solutions. For example, if the only way to have access to the class instance is by passing `this` (or `self`), then you have a problem if you accidentally omit to pass it or to use ':'. Of-course `:` is still valid and will pass the caller as the first argument to the method, so if you like it then freely use it. 
+Unlike other OOP frameworks for Lua, this one is built with an idea that the `:` syntactic sugar creates more problems than solutions. For example, if the only way to have access to the class instance is by passing `this` (or `self`), then you have a problem if you accidentally omit to pass it or to use `:`. Of-course `:` is still valid and will pass the caller as the first argument to the method, so if you like it then freely use it. 
+
+***Lets define a class and then make a single instance***
+```lua
+local ft = require "lib.oop"
+
+-- define the class ft.class.example1.Test
+ft.class.example2.Test() {
+    -- capture global print
+    {print = print};
+    
+    foo = function()
+        print(ft.type(this));
+    end;
+    foo1 = function(this)
+        print(ft.type(this));
+    end;
+}
+local instance = ft.class.example2.Test();
+instance.foo();
+instance:foo1();
+```
+***Output***
+```
+[class ft.class.example1.Test]
+[class ft.class.example1.Test]
+```
+Actually, calling `foo1` is a bit faster. This is due to the fact that you are accessing a local variable instead of a global one (in the scope of the class `this` is global, by overriding it as method parameter you now have a local `this` which is a bit faster to access).
