@@ -1,3 +1,32 @@
+***Let start by examining the code from the first example***
+```lua
+local ft = require "lib.oop"
+ft.class.Test() {
+    {print = print;};
+    constructor = function()
+        print("Hello World!")
+    end;
+}
+local instance = ft.class.Test();
+```
+You might have noticed the strange table at the beginning of the class definition: `{print = print;}`. This is the method environment *extension* table. By default all the methods have very limited access and do not directly see the global `_G` table.
+
+***Consequentially, this will fail:***
+```lua
+local ft = require "lib.oop"
+ft.class.Test() {
+    constructor = function()
+        print("Hello World!")
+    end;
+}
+local instance = ft.class.Test();
+```
+***Output***
+```
+[Error]  ?:-1: attempt to call a nil value (field 'print')
+```
+So by adding the method extension table at the beginning of the class (**must be with index / or key '[1]'**) we can extend the method environment. This is what we did in the first example, by extending the method environment with the `print` function we got access to the global `print` function.
+
 ## Capture and override global functions
 
 This table is mostly used to capture functions defined in the global `_G` table so they can be accessed inside the methods of the class. This provide a very useful and convenient mechanism for sandboxing.
