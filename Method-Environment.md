@@ -1,6 +1,6 @@
 The methods have no access to the global environment and they are sandboxed. In this section we can see how can we mold the environment to our liking.
 
-**Note:** The Method Environment is same for all the methods of an instance but per class. What it means is that there is one Method Environment per class when there is inheritance. Sounds complex but it's not :).
+**Rule:** The Method Environment is same for all the methods of an instance but per class. What it means is that there is one Method Environment per class when there is inheritance. Sounds complex but it's not :).
 
 ***Lets explain it with an example***
 ```lua
@@ -28,6 +28,9 @@ In the above example:
 * `baseFoo1` and `extendedFoo1` as well as `baseFoo2` and `extendedFoo1` have different environments;
 
 That's it! 
+
+**Note:** This rule is a consequence of the `super` table. To achieve a separate super table depending on where the method is located we must have a separate environment per class
+**Note:** See how can we achieve encapsulation by maintaining this rule
 
 **Lets discuss in more details about how the method environment is constructed and accessed**
 
