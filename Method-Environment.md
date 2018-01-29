@@ -30,7 +30,7 @@ That's it!
 
 **Note:** This rule is a consequence of the `super` table. To achieve a separate super table depending on where the method is located (in the class hierarchy) we must have a separate environment per class;
 
-**Note:** [See](../wiki/Encapsulation) how can we achieve encapsulation by maintaining this rule;
+**Note:** [See](../wiki/Encapsulation) how can we achieve encapsulation as a consequence of this rule;
 
 **Lets discuss in more details about how the method environment is constructed and accessed**
 
