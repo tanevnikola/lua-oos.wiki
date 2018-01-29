@@ -29,7 +29,7 @@ So by adding the method extension table at the beginning of the class (**must be
 
 **Limitation:** We can only add functions or tables (and classes, since they are basically tables) to the Method Environment Extensions table.
 
-## Capture and override global functions
+## Capture and/or override global functions
 
 This table is mostly used to capture functions defined in the global `_G` table so they can be accessed inside the methods of the class. This provide a very useful and convenient mechanism for sandboxing.
 
@@ -39,7 +39,7 @@ ft.class.Test() {
     {
         print = function(x) print "Hello " ... x; end;
     };
-    foo = function(msg)
+    print = function(msg)
         print(msg);
     end;
 }
