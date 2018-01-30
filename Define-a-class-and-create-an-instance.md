@@ -6,16 +6,14 @@ local ft = require "lib.oos"
 
 -- define the class ft.class.example1.Test
 ft.class.example1.Test() {
-    -- capture global print
     {print = print};
-    
     constructor = function()
         print("Hello World!")
     end;
 }
 -- make an instance of the class
 local instance = ft.class.example1.Test();
--- print the type of the instance (the utilities will be explained in more details in a separate section)
+-- print the type
 print(ft.type(instance));
 ```
 ***Output***
