@@ -6,6 +6,7 @@ local ft = require "lib.oos"
 
 -- define the class ft.class.example1.Test
 ft.class.example1.Test() {
+    -- capture global print
     {print = print};
     constructor = function()
         print("Hello World!")
@@ -35,7 +36,6 @@ local ft = require "lib.oos"
 ft.class.example2.Test() {
     -- capture global print
     {print = print};
-    
     foo = function()
         print(ft.type(this));
     end;
